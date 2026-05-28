@@ -23,7 +23,7 @@
 ```sql
 CREATE TABLE retail_sales
             (
-                transaction_id INT PRIMARY KEY,	
+                transactions_id INT PRIMARY KEY,	
                 sale_date DATE,	 
                 sale_time TIME,	
                 customer_id	INT,
@@ -131,7 +131,7 @@ SELECT * FROM retail_sales
 WHERE total_sale > 1000
 ```
 
-6. **Write a SQL query to find the total number of transactions (transaction_id) made by each gender in each category.**:
+6. **Write a SQL query to find the total number of transactions (transactions_id) made by each gender in each category.**:
 ```sql
 SELECT 
     category,
